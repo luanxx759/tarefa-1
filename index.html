@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Minimalista</title>
+    <style>
+        /* Variáveis de Cores Quentes Neutras */
+        :root {
+            --bg-color: #fcf9f5;      /* Creme suave */
+            --accent-warm: #d68c67;   /* Terracota suave */
+            --text-main: #4a3f35;     /* Marrom acinzentado */
+            --text-light: #8c7e72;    /* Neutro médio */
+            --card-bg: #ffffff;       /* Branco puro para contraste */
+            --border: #eee3d8;        /* Bege claro para divisores */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navegação Refinada */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 2rem 10%;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            letter-spacing: -1px;
+            color: var(--accent-warm);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-warm);
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 100px 10%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        header .highlight {
+            color: var(--accent-warm);
+            font-style: italic;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 2.5rem;
+        }
+
+        .btn {
+            background-color: var(--accent-warm);
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(214, 140, 103, 0.2);
+        }
+
+        /* Seção de Projetos */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 5rem 10%;
+            background-color: #fff; /* Quebra de seção */
+        }
+
+        .card {
+            background: var(--bg-color);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--accent-warm);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            nav { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Studio.Warm</div>
+        <ul>
+            <li><a href="#">Trabalhos</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Criando experiências <span class="highlight">humanas</span> no mundo digital.</h1>
+        <p>Designer multidisciplinar focado em estética minimalista e interfaces que respiram.</p>
+        <a href="#" class="btn-primary btn">Explorar Projetos</a>
+    </header>
+
+    <section class="container">
+        <div class="card">
+            <h3>Curadoria Orgânica</h3>
+            <p>Exploração de texturas e paletas que fogem do óbvio, trazendo conforto visual ao usuário final.</p>
+        </div>
+        <div class="card">
+            <h3>Arquitetura Limpa</h3>
+            <p>Desenvolvimento focado em código sustentável e interfaces que priorizam o conteúdo essencial.</p>
+        </div>
+        <div class="card">
+            <h3>Branding Visual</h3>
+            <p>Criação de marcas que possuem voz própria através de cores quentes e tipografias elegantes.</p>
+        </div>
+    </section>
+
+</body>
+</html>
